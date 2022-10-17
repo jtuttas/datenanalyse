@@ -5,5 +5,8 @@
             "api-key": "***REMOVED_AZURE_KEY***",
             "cognitive-service-key": "***REMOVED_AZURE_KEY***"
         }
-    }
+    },
+    "cSpell.words": [
+        "Moodle"
+    ]
 }
