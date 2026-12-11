@@ -60,6 +60,10 @@ color: #1a1a1a;
 img {
 max-width: 100%;
 }
+svg {
+height: auto;
+max-width: 100%;
+}
 h1, h2, h3, h4, h5, h6 {
 margin-top: 1.4em;
 }
@@ -103,8 +107,8 @@ background-color: transparent;
 overflow: visible;
 }
 hr {
-background-color: #1a1a1a;
 border: none;
+border-top: 1px solid #1a1a1a;
 height: 1px;
 margin: 1em 0;
 }
@@ -174,15 +178,15 @@ vertical-align: middle;
 <col style="width: 38%" />
 </colgroup>
 <thead>
-<tr class="header">
+<tr>
 <th style="text-align: left;">Lernfeld</th>
 <th style="text-align: left;">Bildungsgang</th>
 <th style="text-align: center;">Ausbildungsjahr</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td style="text-align: left;">LF 10c:</br><img style="vertical-align:middle" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABAQMAAAAl21bKAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAApJREFUCB1jYAAAAAIAAc/INeUAAAAASUVORK5CYII=" alt="\newline" title="\newline" class="math inline" />Werkzeuge des
+<tr>
+<td style="text-align: left;">LF 10c:</br><img role="img" aria-label="\newline" style="vertical-align:middle" src="data:image/png;base64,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" alt="\newline" title="\newline" class="math inline" />Werkzeuge des
 maschinellen Lernens einsetzen</td>
 <td style="text-align: left;">Fachinformatiker für Daten- und
 Prozessanalyse (FIDP)</td>
@@ -221,14 +225,14 @@ moralische und wirtschaftliche Aspekte.</p>
 <col style="width: 38%" />
 </colgroup>
 <thead>
-<tr class="header">
+<tr>
 <th style="text-align: left;">Curricularer Bezug</th>
 <th style="text-align: left;">Titel der Lernsituation (Kurzfassung)</th>
 <th style="text-align: center;">Geplanter Zeitrichtwert</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">Rahmenlehrplan für Fachinformatiker für
 Daten- und Prozessanalyse in der Fassung vom 13.12.2019, S. 27</td>
 <td style="text-align: left;">LS 10.1: Maschine Learning Systeme im
@@ -264,7 +268,7 @@ Fähigkeiten und Kenntnisse</h3>
 <col style="width: 25%" />
 </colgroup>
 <thead>
-<tr class="header">
+<tr>
 <th style="text-align: left;"></th>
 <th style="text-align: left;">Handlungskompetenz</br>(Fachkompetenz und
 Personale Kompetenz)</th>
@@ -273,7 +277,7 @@ Personale Kompetenz)</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">Informieren bzw. Analysieren</td>
 <td style="text-align: left;">Nutzungsszenarien von KI am Alltag nennen
 </br> Begriffe wie ML,Deep Learning und KI einordnen </br> Moralische
@@ -286,14 +290,14 @@ Technologie</td>
 <td style="text-align: left;">Einzelarbeit </br> Plenum </br>
 Wortwolke</td>
 </tr>
-<tr class="even">
+<tr>
 <td style="text-align: left;">Planen / Entscheiden</td>
 <td style="text-align: left;">Kategorien von KI Problemen nennen</td>
 <td style="text-align: left;">Die Schüler informieren sich über
 Kategorien von KI Problemen</td>
 <td style="text-align: left;">Einzelarbeit</td>
 </tr>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">Durchführen</td>
 <td style="text-align: left;">Anwendungsszenarien von KI
 Kategorisieren</td>
@@ -301,7 +305,7 @@ Kategorisieren</td>
 zuvor identifizierten Einsatzszenarien den Kategorien zu</td>
 <td style="text-align: left;">Gruppenarbeit </br> Board</td>
 </tr>
-<tr class="even">
+<tr>
 <td style="text-align: left;">Kontrollieren / Bewerten</td>
 <td style="text-align: left;">Die eigene Meinung äußern und kritisch
 hinterfragen</td>
@@ -309,7 +313,7 @@ hinterfragen</td>
 und Diskutieren ihre Einteilung</td>
 <td style="text-align: left;">Plenum</td>
 </tr>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">Reflektieren</td>
 <td style="text-align: left;">Grenzen der KI Nutzung erkennen</td>
 <td style="text-align: left;">Die Schülerinnen und Schüler verfassen
